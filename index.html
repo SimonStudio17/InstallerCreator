@@ -1,0 +1,146 @@
+
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Installer Creator – Downloads</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #0b1020;
+            color: white;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 25px;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 750px;
+            text-align: center;
+        }
+
+        .logo {
+            font-size: 55px;
+            margin-bottom: 15px;
+        }
+
+        h1 {
+            font-size: 38px;
+            margin-bottom: 12px;
+        }
+
+        .subtitle {
+            color: #aab3c5;
+            margin-bottom: 40px;
+            font-size: 16px;
+        }
+
+        .versions {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: #151d32;
+            border: 1px solid #293650;
+            border-radius: 16px;
+            padding: 30px 20px;
+            transition: 0.2s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            border-color: #638cff;
+        }
+
+        .card h2 {
+            font-size: 25px;
+            margin-bottom: 12px;
+        }
+
+        .card p {
+            color: #aab3c5;
+            margin-bottom: 25px;
+        }
+
+        .download {
+            display: inline-block;
+            background: #3867f5;
+            color: white;
+            text-decoration: none;
+            padding: 13px 25px;
+            border-radius: 9px;
+            font-weight: bold;
+            transition: 0.2s;
+        }
+
+        .download:hover {
+            background: #5680ff;
+        }
+
+        footer {
+            margin-top: 40px;
+            color: #748099;
+            font-size: 13px;
+        }
+
+        footer a {
+            color: #8daaff;
+            text-decoration: none;
+        }
+    </style>
+</head>
+<body>
+
+    <main class="container">
+        <div class="logo">📦</div>
+
+        <h1>Installer Creator</h1>
+        <p class="subtitle">
+            Pobierz Installer Creator i twórz własne instalatory .exe!
+        </p>
+
+        <div class="versions">
+
+            <div class="card">
+                <h2>Version 1.0</h2>
+                <p>Pierwsza stabilna wersja Installer Creator.</p>
+                <a class="download"
+                   href="https://github.com/SimonStudio17/InstallerCreator/releases/download/InstallerCreator/InstallerCreator.exe">
+                    ⬇ Pobierz v1.0
+                </a>
+            </div>
+
+            <div class="card">
+                <h2>Version 1.1</h2>
+                <p>Nowsza wersja Installer Creator.</p>
+                <a class="download"
+                   href="https://github.com/SimonStudio17/InstallerCreator/releases/download/InstallerCreator_v1.1/InstallerCreator.exe">
+                    ⬇ Pobierz v1.1
+                </a>
+            </div>
+
+        </div>
+
+        <footer>
+            Installer Creator · SimonStudio17
+            <br><br>
+            <a href="https://github.com/SimonStudio17/InstallerCreator">
+                GitHub Repository
+            </a>
+        </footer>
+    </main>
+
+</body>
+</html>
